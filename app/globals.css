@@ -94,3 +94,42 @@ body {
     scroll-behavior: auto;
   }
 }
+
+/*
+  Printed documents (admit card, marksheet, enrollment form, affiliation form): one A4 sheet per
+  .doc-sheet, no page margins, and only the document is printed — website or portal chrome is hidden.
+*/
+@page {
+  size: A4;
+  margin: 0;
+}
+@media print {
+  html {
+    font-size: 16px;
+  }
+  body:has(.doc-print-root) {
+    background: #fff;
+  }
+  body:has(.doc-print-root) * {
+    visibility: hidden;
+  }
+  /* Same :has() prefix as the rule above, so this one is more specific and wins */
+  body:has(.doc-print-root) .doc-print-root,
+  body:has(.doc-print-root) .doc-print-root * {
+    visibility: visible;
+  }
+  .doc-print-root {
+    position: absolute;
+    inset: 0 auto auto 0;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  .doc-sheet {
+    break-after: page;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  .doc-sheet:last-child {
+    break-after: auto;
+  }
+}

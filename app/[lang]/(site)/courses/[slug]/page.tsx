@@ -122,7 +122,6 @@ async function CourseDetails({ params }: { params: Promise<{ slug: string }> }) 
           <div className="rounded-xl bg-navy p-6 text-white shadow-md">
             <h2 className="font-serif text-xl font-black">{p.applyTitle}</h2>
             <p className="mt-2 text-sm text-white/85">{p.applyText}</p>
-            <p className="mt-3 text-xs text-white/60">{p.feesNote}</p>
             <Link
               href={href(lang, `/student-zone?course=${course.slug}#register`)}
               className="mt-5 flex items-center justify-center gap-2 rounded-md bg-saffron px-4 py-2.5 font-semibold hover:bg-saffron-dark"

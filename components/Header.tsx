@@ -2,15 +2,16 @@ import Image from "next/image";
 import Link from "next/link";
 import { getDictionary, getLang, href } from "@/i18n";
 
-/** State Emblem (transparent PNG). Pass `light` to render it white on dark backgrounds. */
-export function Emblem({ className = "", light = false }: { className?: string; light?: boolean }) {
+/** IVEC logo (round seal, transparent PNG). Size it with a height class; it stays square. */
+export function Logo({ className = "" }: { className?: string }) {
   return (
     <Image
-      src="/logos/emblem.png"
-      alt="State Emblem of India"
-      width={75}
-      height={140}
-      className={`w-auto shrink-0 ${light ? "brightness-0 invert" : ""} ${className}`}
+      src="/logos/ivec-logo.png"
+      alt="IVEC logo"
+      width={160}
+      height={160}
+      priority
+      className={`aspect-square w-auto shrink-0 ${className}`}
     />
   );
 }
@@ -23,7 +24,7 @@ export async function Header() {
     <header className="border-b border-slate-200 bg-white">
       <div className="flex container-x items-center justify-between gap-4 py-3">
         <Link href={href(lang)} aria-label={t.header.homeLabel} className="flex items-center gap-3">
-          <Emblem className="h-14 sm:h-16" />
+          <Logo className="h-14 sm:h-16" />
           <div className="leading-tight">
             <p lang="hi" className="font-hindi text-sm font-bold text-maroon sm:text-lg">
               राष्ट्रीय व्यावसायिक शिक्षा और प्रशिक्षण परिषद

@@ -2,7 +2,7 @@ import { ChevronRight, Mail, MapPin, Phone } from "lucide-react";
 import Link from "next/link";
 import { contact } from "@/data/site";
 import { getDictionary, getLang, href, type Locale } from "@/i18n";
-import { Emblem } from "./Header";
+import { Logo } from "./Header";
 
 function LinkList({ lang, title, items }: { lang: Locale; title: string; items: { label: string; href: string }[] }) {
   return (
@@ -36,7 +36,7 @@ export async function Footer() {
 
       <div className="grid container-x gap-10 py-12 sm:grid-cols-2 lg:grid-cols-[1.6fr_1fr_1fr_1.2fr] lg:divide-x lg:divide-white/15 lg:*:px-6 lg:[&>*:first-child]:pl-0">
         <div className="flex gap-4">
-          <Emblem light className="h-16" />
+          <Logo className="h-16" />
           <div>
             <p lang="en" className="font-serif text-lg font-black leading-snug">{f.orgName}</p>
             <p lang="hi" className="mt-1 font-hindi text-sm text-white/85">

@@ -70,6 +70,8 @@ export const en = {
           { label: "Affiliation Process", href: "/affiliation" },
           { label: "Apply for Affiliation", href: "/affiliation#apply" },
           { label: "Affiliated Centres", href: "/affiliation#centres" },
+          { label: "Affiliation Form (PDF)", href: "/print/affiliation-form" },
+          { label: "College Login", href: "/college/login" },
         ],
       },
       {
@@ -78,15 +80,8 @@ export const en = {
         children: [
           { label: "Admission Process", href: "/student-zone" },
           { label: "Examinations", href: "/student-zone#exams" },
-          { label: "Results", href: "/student-zone#results" },
-        ],
-      },
-      {
-        label: "Verification",
-        href: "/verification",
-        children: [
-          { label: "Certificate Verification", href: "/verification#certificate" },
-          { label: "Centre Verification", href: "/verification#centre" },
+          { label: "Admit Card", href: "/admit-card" },
+          { label: "Result", href: "/result" },
         ],
       },
       {
@@ -178,7 +173,7 @@ export const en = {
   admissionSteps: [
     { icon: ic("user"), title: "Register", text: "Create your student account" },
     { icon: ic("search"), title: "Choose a Course", text: "Select from a wide range of programmes" },
-    { icon: ic("card"), title: "Enroll & Pay", text: "Complete the enrollment process" },
+    { icon: ic("certificate"), title: "Enroll", text: "Complete the enrollment process" },
     { icon: ic("award"), title: "Learn & Get Certified", text: "Receive a nationally recognized certificate" },
   ],
 
@@ -246,6 +241,7 @@ export const en = {
       { label: "Guidelines", href: "/resources#guidelines" },
       { label: "FAQs", href: "/resources#faqs" },
       { label: "Learning Resources", href: "/resources#learning" },
+      { label: "College Login", href: "/college/login" },
     ] as Link[],
     contactTitle: "Contact Us",
     address: "New Delhi, India",
@@ -288,14 +284,14 @@ export const en = {
       eyebrow: "Who We Are",
       title: "An autonomous council for skill-based education",
       paras: [
-        "IVEC designs job-oriented diploma and certificate programmes, affiliates training centres that meet its standards, conducts examinations and awards certificates that can be verified online.",
+        "IVEC designs job-oriented diploma and certificate programmes, affiliates training centres that meet its standards, conducts examinations and awards certificates.",
         "As an autonomous body, IVEC is governed by its own Governing Body. It sets its own curriculum, examination and certification standards, and reviews them regularly with academic and industry experts so that what students learn matches what employers need.",
         "Through a growing network of affiliated study centres, IVEC brings practical, affordable training closer to learners in towns and villages — including school pass-outs, working youth and women seeking self-employment.",
       ],
       facts: [
         { icon: ic("landmark"), label: "Autonomous Body", text: "Own governing, academic and examination bodies" },
         { icon: ic("network"), label: "Centre Network", text: "Training delivered through affiliated study centres" },
-        { icon: ic("certificate"), label: "Verifiable Certificates", text: "Every certificate can be checked online" },
+        { icon: ic("certificate"), label: "Recognised Certificates", text: "Marksheet and certificate issued by IVEC" },
         { icon: ic("briefcase"), label: "Job-Oriented", text: "Practical, skill-first course design" },
       ],
     },
@@ -308,7 +304,7 @@ export const en = {
       mission: [
         "Offer industry-relevant, practical courses that are affordable and easy to access.",
         "Build a nationwide network of well-equipped, quality-assured training centres.",
-        "Conduct fair, transparent assessments and issue certificates that can be verified.",
+        "Conduct fair, transparent assessments and issue certificates students can rely on.",
         "Support learners with career guidance, apprenticeship links and self-employment skills.",
         "Promote skill education among women, rural youth and under-served communities.",
       ],
@@ -321,26 +317,26 @@ export const en = {
         { icon: ic("landmark"), title: "Affiliation of Centres", text: "Inspecting and affiliating study centres that meet infrastructure, faculty and quality norms." },
         { icon: ic("presentation"), title: "Trainer Development", text: "Orienting centre faculty on curriculum delivery, practical training and assessment." },
         { icon: ic("search"), title: "Assessment & Examination", text: "Conducting theory and practical examinations under a common, transparent process." },
-        { icon: ic("certificate"), title: "Certification & Verification", text: "Issuing marksheets and certificates, with online verification for students and employers." },
+        { icon: ic("certificate"), title: "Certification", text: "Issuing marksheets and certificates to successful candidates." },
         { icon: ic("briefcase"), title: "Industry & Career Linkages", text: "Connecting learners with apprenticeships, placement drives and self-employment guidance." },
       ],
     },
     certification: {
       title: "How Certification Works",
-      text: "A simple, transparent path from admission to a verifiable certificate.",
+      text: "A simple, transparent path from admission to a certificate.",
       steps: [
         { title: "Enrol", text: "Take admission in a course at an IVEC-affiliated study centre." },
         { title: "Train", text: "Attend classroom and practical sessions as per the IVEC syllabus." },
         { title: "Assessment", text: "Appear for theory and practical examinations conducted by IVEC." },
         { title: "Certificate", text: "Successful candidates receive a marksheet and certificate from IVEC." },
-        { title: "Verify", text: "Anyone can verify the certificate online using the enrolment number." },
+        { title: "Result", text: "Check your admit card and result online with your roll number." },
       ],
     },
     chairman: {
       title: "Chairman’s Message",
       message: [
         "Skills are the most direct bridge between education and a dignified livelihood. Every year, lakhs of young people complete school without a clear path to work. IVEC exists to give them that path — through courses that are practical, affordable and close to home.",
-        "Our promise to students is simple: learn real skills, be assessed fairly, and receive a certificate that you can be proud of and that anyone can verify. Our promise to our study centres is equally simple: clear standards, honest support and a partnership that grows with you.",
+        "Our promise to students is simple: learn real skills, be assessed fairly, and receive a certificate that you can be proud of and that is earned on merit. Our promise to our study centres is equally simple: clear standards, honest support and a partnership that grows with you.",
         "I invite every learner, parent, educator and industry partner to join us in building a skilled and self-reliant India.",
       ],
       signoff: "Chairman",
@@ -366,7 +362,6 @@ export const en = {
     infoTitle: "Before you apply",
     info: [
       "Minimum eligibility for most courses is 10th pass; PGDCA requires graduation.",
-      "Fees start from ₹5,000 and vary by course and study centre.",
       "Training is delivered at IVEC-affiliated study centres, with practical sessions.",
     ],
     learn: "What you will learn",
@@ -378,8 +373,7 @@ export const en = {
     backToCourses: "All courses",
     modeValue: "Classroom + practical training at an affiliated study centre",
     certificate: "Certificate",
-    certificateValue: "Diploma / marksheet issued by IVEC, verifiable online",
-    feesNote: "Fees vary by study centre",
+    certificateValue: "Diploma / marksheet issued by IVEC",
   },
 
   affiliationPage: {
@@ -389,7 +383,7 @@ export const en = {
     benefitsTitle: "Benefits of IVEC affiliation",
     benefits: [
       { icon: ic("book"), title: "Ready Curriculum", text: "Approved syllabi, course structure and teaching guidelines for every course." },
-      { icon: ic("certificate"), title: "Verifiable Certificates", text: "Your students receive IVEC certificates that can be verified online." },
+      { icon: ic("certificate"), title: "IVEC Certificates", text: "Your students receive marksheets and certificates issued by IVEC." },
       { icon: ic("presentation"), title: "Trainer Orientation", text: "Orientation for your faculty on teaching and practical assessment." },
       { icon: ic("monitor"), title: "Centre Login", text: "Manage admissions, enrolments and exams through the centre portal." },
       { icon: ic("badge"), title: "Brand & Marketing Support", text: "Use of IVEC affiliated-centre identity and admission material." },
@@ -424,8 +418,7 @@ export const en = {
     ] as Field[],
     centresTitle: "Affiliated Centres",
     centresText:
-      "A searchable list of affiliated centres will be published here. Until then, contact us with your city or district and we will share the nearest centre, or check a centre code on the verification page.",
-    centresVerify: "Verify a centre",
+      "A searchable list of affiliated centres will be published here. Until then, contact us with your city or district and we will share the nearest centre.",
   },
 
   studentPage: {
@@ -467,37 +460,7 @@ export const en = {
     results: [
       { title: "Declaration", text: "Results are usually declared within 30–45 days of the examination and shared with your study centre." },
       { title: "Marksheet & certificate", text: "Marksheets and certificates are dispatched to the study centre for distribution to students." },
-      { title: "Online verification", text: "Your certificate can be verified online with your enrolment number." },
     ],
-    verifyCta: "Verify a certificate",
-  },
-
-  verificationPage: {
-    title: "Verification",
-    intro: "Verify an IVEC student certificate or an affiliated study centre.",
-    certificateTitle: "Certificate Verification",
-    certificateText: "Enter the enrolment number and date of birth printed on the marksheet or certificate.",
-    certificateSubject: "Certificate verification request",
-    certificateFields: [
-      { name: "enrolment", label: "Enrolment / certificate number", required: true },
-      { name: "dob", label: "Date of birth", type: "date", required: true },
-      { name: "name", label: "Student name (as on certificate)" },
-      { name: "requester", label: "Your name / organisation", required: true },
-      { name: "email", label: "Your email", type: "email", required: true },
-    ] as Field[],
-    centreTitle: "Centre Verification",
-    centreText: "Check whether a study centre is affiliated with IVEC before taking admission.",
-    centreSubject: "Centre verification request",
-    centreFields: [
-      { name: "code", label: "Centre code", required: true },
-      { name: "centre", label: "Centre name & city" },
-      { name: "email", label: "Your email", type: "email", required: true },
-    ] as Field[],
-    notice:
-      "Instant online verification is being set up. Until it goes live, requests are answered by email within 2 working days.",
-    alertTitle: "Beware of fake certificates",
-    alertText:
-      "IVEC certificates are issued only through affiliated study centres. If anyone offers a certificate without admission, training and examination, please report it to us.",
   },
 
   resourcesPage: {
@@ -524,8 +487,8 @@ export const en = {
       {
         title: "For students",
         items: [
-          "Take admission only at an IVEC-affiliated centre — verify the centre code first.",
-          "Keep your enrolment number, fee receipts and admit card safely.",
+          "Take admission only at an IVEC-affiliated centre — ask the centre for its IVEC centre code.",
+          "Keep your enrolment number and admit card safely.",
           "Maintain at least 75% attendance to be eligible for the examination.",
           "Check notices regularly for exam dates and results.",
         ],
@@ -535,7 +498,7 @@ export const en = {
         items: [
           "Enrol students within the admission window announced for each session.",
           "Follow the approved syllabus and keep attendance and practical records.",
-          "Display the affiliation certificate and fee details at the centre.",
+          "Display the affiliation certificate at the centre.",
           "Conduct examinations strictly as per IVEC instructions.",
         ],
       },
@@ -547,8 +510,6 @@ export const en = {
     faqs: [
       { q: "Who can take admission in IVEC courses?", a: "Most diploma courses need a 10th pass. PGDCA requires graduation. Check the eligibility shown on each course page." },
       { q: "Where are classes held?", a: "Classes and practical training are held at IVEC-affiliated study centres. Contact us to find a centre near you." },
-      { q: "What are the fees?", a: "Fees start from ₹5,000 and vary by course and study centre. Your centre will share the exact fee structure." },
-      { q: "How can I verify my certificate?", a: "Use the Certificate Verification form on the Verification page with your enrolment number and date of birth." },
       { q: "How can my institute become an IVEC study centre?", a: "Apply through the Affiliation page. Our team will guide you through documents, inspection and approval." },
       { q: "Is IVEC an autonomous body?", a: "Yes. IVEC functions as an autonomous council with its own governing, academic and examination bodies." },
     ],
@@ -556,7 +517,7 @@ export const en = {
 
   contactPage: {
     title: "Contact Us",
-    intro: "Questions about courses, admission, affiliation or verification? We are here to help.",
+    intro: "Questions about courses, admission, affiliation or results? We are here to help.",
     address: "Address",
     email: "Email",
     phone: "Phone",
@@ -568,7 +529,7 @@ export const en = {
       { name: "name", label: "Full name", required: true },
       { name: "phone", label: "Mobile number", type: "tel" },
       { name: "email", label: "Email", type: "email", required: true },
-      { name: "topic", label: "Topic", type: "select", options: ["Admission", "Affiliation", "Examination / Result", "Verification", "Other"] },
+      { name: "topic", label: "Topic", type: "select", options: ["Admission", "Affiliation", "Examination / Result", "Other"] },
       { name: "message", label: "Message", type: "textarea", required: true },
     ] as Field[],
   },
@@ -579,7 +540,7 @@ export const en = {
       title: "Privacy Policy",
       sections: [
         { h: "Information we collect", p: "When you contact us or send an enquiry, we receive the details you choose to share, such as your name, phone number, email and course of interest." },
-        { h: "How we use it", p: "We use these details only to respond to your request, process admissions, affiliations and verifications, and share important updates." },
+        { h: "How we use it", p: "We use these details only to respond to your request, process admissions and affiliations, and share important updates." },
         { h: "Sharing", p: "We do not sell your information. Details may be shared with the relevant study centre to process your admission." },
         { h: "Contact", p: "For any privacy question or to ask us to delete your details, write to us at the email address given on the Contact page." },
       ],
@@ -588,7 +549,7 @@ export const en = {
       title: "Terms & Conditions",
       sections: [
         { h: "Use of this website", p: "The content of this website is for general information about IVEC, its courses and services. It may be updated without notice." },
-        { h: "Courses and fees", p: "Course structure, eligibility and fees may change. The details confirmed by your study centre at the time of admission apply." },
+        { h: "Courses", p: "Course structure and eligibility may change. The details confirmed by your study centre at the time of admission apply." },
         { h: "Certificates", p: "Certificates are issued only to candidates who complete the course and pass the examination through an affiliated study centre." },
         { h: "Intellectual property", p: "Text, logos and material on this website may not be reproduced without written permission from IVEC." },
       ],

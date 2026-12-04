@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { FileText } from "lucide-react";
+import { Download, FileText } from "lucide-react";
 import { CheckList, Section } from "@/components/Blocks";
 import { Icon } from "@/components/Icon";
 import { MailtoForm } from "@/components/MailtoForm";
@@ -8,6 +8,7 @@ import { PageHero, PageToc } from "@/components/PageHero";
 import { courseOptions } from "@/data/courseOptions";
 import { contact } from "@/data/site";
 import { getDictionary, getLang, href } from "@/i18n";
+import { portalDictionaries } from "@/i18n/portal";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getDictionary();
@@ -52,7 +53,29 @@ export default async function StudentZonePage() {
           ))}
         </ol>
 
-        <div className="mt-10 rounded-xl border border-saffron/30 bg-cream p-6">
+        <div className="mt-10 rounded-xl border border-navy/15 bg-white p-6 shadow-sm">
+          <h3 className="flex items-center gap-2 font-semibold text-navy">
+            <Download className="h-5 w-5 text-maroon" aria-hidden="true" /> {portalDictionaries[lang].docs.formsTitle}
+          </h3>
+          <p className="mt-2 text-sm text-slate-600">{portalDictionaries[lang].docs.formsText}</p>
+          <div className="mt-4 flex flex-wrap gap-3">
+            {[
+              ["/forms/ivec-student-enrollment-form.pdf", portalDictionaries[lang].docs.blankEnrollment],
+              ["/forms/ivec-self-declaration-form.pdf", portalDictionaries[lang].docs.blankDeclaration],
+            ].map(([file, label]) => (
+              <a
+                key={file}
+                href={file}
+                download
+                className="inline-flex items-center gap-2 rounded-md bg-maroon px-5 py-2.5 text-sm font-semibold text-white hover:bg-maroon/90"
+              >
+                <Download className="h-4 w-4" aria-hidden="true" /> {label}
+              </a>
+            ))}
+          </div>
+        </div>
+
+        <div className="mt-6 rounded-xl border border-saffron/30 bg-cream p-6">
           <h3 className="flex items-center gap-2 font-semibold text-navy">
             <FileText className="h-5 w-5 text-maroon" aria-hidden="true" /> {s.documentsTitle}
           </h3>
@@ -77,15 +100,15 @@ export default async function StudentZonePage() {
 
       <Section id="exams" title={s.examsTitle}>
         <InfoCards items={s.exams} />
+        <Link href={href(lang, "/admit-card")} className="mt-8 inline-flex items-center gap-2 rounded-md bg-maroon px-5 py-2 text-sm font-semibold text-white hover:bg-maroon/90">
+          {portalDictionaries[lang].lookup.admitTitle}
+        </Link>
       </Section>
 
       <Section id="results" title={s.resultsTitle} tinted>
         <InfoCards items={s.results} />
-        <Link
-          href={href(lang, "/verification#certificate")}
-          className="mt-8 inline-flex items-center gap-2 rounded-md border-2 border-navy px-5 py-2 text-sm font-semibold text-navy hover:bg-navy hover:text-white"
-        >
-          {s.verifyCta}
+        <Link href={href(lang, "/result")} className="mt-8 mr-3 inline-flex items-center gap-2 rounded-md bg-maroon px-5 py-2 text-sm font-semibold text-white hover:bg-maroon/90">
+          {portalDictionaries[lang].lookup.resultTitle}
         </Link>
       </Section>
     </>

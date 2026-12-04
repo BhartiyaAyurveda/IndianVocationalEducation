@@ -1,8 +1,5 @@
 import type { Metadata } from "next";
 import { Inter, Merriweather, Noto_Sans_Devanagari } from "next/font/google";
-import { Footer } from "@/components/Footer";
-import { SiteHeader } from "@/components/SiteHeader";
-import { TopBar } from "@/components/TopBar";
 import { getDictionary, getLang } from "@/i18n";
 import { locales } from "@/i18n/config";
 import "../globals.css";
@@ -36,7 +33,6 @@ export async function generateMetadata(): Promise<Metadata> {
 
 export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
   const lang = await getLang();
-  const t = await getDictionary();
 
   return (
     <html
@@ -44,10 +40,7 @@ export default async function RootLayout({ children }: LayoutProps<"/[lang]">) {
       className={`${inter.variable} ${merriweather.variable} ${devanagari.variable} antialiased`}
     >
       <body className="min-h-full font-sans">
-        <TopBar lang={lang} t={t.topBar} />
-        <SiteHeader />
-        <main id="main">{children}</main>
-        <Footer />
+        {children}
       </body>
     </html>
   );

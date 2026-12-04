@@ -6,6 +6,7 @@ import { MailtoForm } from "@/components/MailtoForm";
 import { PageHero } from "@/components/PageHero";
 import { contact } from "@/data/site";
 import { getDictionary, getLang, href } from "@/i18n";
+import { portalDictionaries } from "@/i18n/portal";
 
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getDictionary();
@@ -41,6 +42,12 @@ export default async function AffiliationPage() {
 
       <Section id="apply" title={a.applyTitle} text={a.applyText} tinted>
         <div className="mt-8 max-w-3xl">
+          <Link
+            href={href(lang, "/print/affiliation-form")}
+            className="mb-6 inline-flex items-center gap-2 rounded-md bg-navy px-5 py-2 text-sm font-semibold text-white hover:bg-navy-dark"
+          >
+            {portalDictionaries[lang].docs.affiliationForm}
+          </Link>
           <MailtoForm fields={a.applyFields} subject={a.applySubject} to={contact.email} t={t.forms} />
         </div>
       </Section>
@@ -51,12 +58,6 @@ export default async function AffiliationPage() {
           <div>
             <p className="text-slate-700">{a.centresText}</p>
             <div className="mt-4 flex flex-wrap gap-3">
-              <Link
-                href={href(lang, "/verification#centre")}
-                className="inline-flex items-center gap-2 rounded-md bg-maroon px-4 py-2 text-sm font-semibold text-white hover:bg-maroon/90"
-              >
-                {a.centresVerify}
-              </Link>
               <Link
                 href={href(lang, "/contact")}
                 className="inline-flex items-center gap-2 rounded-md border-2 border-navy px-4 py-1.5 text-sm font-semibold text-navy hover:bg-navy hover:text-white"
