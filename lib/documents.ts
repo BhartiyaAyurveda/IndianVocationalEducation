@@ -1,5 +1,5 @@
 // Gathers what each document prints. Every function returns { data, collegeId } or { error }.
-import { getCourse } from "@/data/courses";
+import { durationLabel, getCourse } from "@/data/courses";
 import { db } from "./db";
 import type { AdmitCardData, DocStudent, EnrollmentFormData, MarksheetData } from "./document-types";
 import { sessionSubjects, type ExamSession } from "./exams";
@@ -46,7 +46,7 @@ export async function enrollmentFormData(regId: string): Promise<Result<Enrollme
     data: {
       ...student(r),
       status: r.status,
-      course_years: getCourse(r.course_slug)?.years ?? 1,
+      course_duration: durationLabel(getCourse(r.course_slug) ?? { years: 1 }, "en").toUpperCase(),
       gender: r.gender as string,
       category: r.category as string,
       aadhaar_no: r.aadhaar_no as string,

@@ -22,7 +22,7 @@ export function EnrollmentForm({ d }: { d: EnrollmentFormData }) {
       <Box title="1. Course & Institute Details">
         <div className="grid grid-cols-2 gap-x-4">
           <Pair label="Course Name" value={d.course_label} wide />
-          <Pair label="Duration" value={`${d.course_years} YEAR${d.course_years > 1 ? "S" : ""}`} />
+          <Pair label="Duration" value={d.course_duration} />
           <Pair label="Academic Session" value={d.academic_session} />
           <Pair label="Institute / Centre" value={centre(d.college)} wide />
         </div>

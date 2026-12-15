@@ -24,7 +24,7 @@ export type DocStudent = {
 
 export type EnrollmentFormData = DocStudent & {
   status: "pending" | "query" | "approved" | "rejected";
-  course_years: number;
+  course_duration: string; // "1 YEAR", "6 MONTHS"
   gender: string;
   category: string;
   aadhaar_no: string;
