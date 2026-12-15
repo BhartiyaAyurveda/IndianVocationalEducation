@@ -71,7 +71,7 @@ export function StudentLookup({ kind, lang }: { kind: "admit-card" | "result"; l
         ) : (
           <label className="block">
             <span className="mb-1 block text-xs font-semibold uppercase text-slate-600">{t.fields.enrollmentNo}</span>
-            <input name="enrollment_no" required className={`${input} font-mono uppercase`} placeholder="IVEC01232401" autoComplete="off" />
+            <input name="enrollment_no" required className={`${input} font-mono uppercase`} placeholder="ITVTEC01232401" autoComplete="off" />
           </label>
         )}
         <label className="block">

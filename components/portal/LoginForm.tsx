@@ -32,7 +32,7 @@ export function LoginForm({ area }: { area: "admin" | "college" }) {
     <div className="flex min-h-screen items-center justify-center bg-gradient-to-br from-navy to-navy-dark px-4 py-10">
       <div className="w-full max-w-sm overflow-hidden rounded-xl bg-white shadow-2xl">
         <div className="border-b-4 border-saffron bg-cream px-6 py-6 text-center">
-          <Image src="/logos/ivec-logo.png" alt="IVEC logo" width={72} height={72} className="mx-auto h-18 w-18" />
+          <Image src="/logos/logo.png" alt="Indian Technical Vocational and Training Education Council logo" width={72} height={72} className="mx-auto h-18 w-18" />
           <p className="mt-3 font-serif text-lg font-black text-navy">{t.common.council}</p>
           <p className="text-sm font-semibold text-maroon">{area === "admin" ? t.common.adminPortal : t.common.collegePortal}</p>
         </div>

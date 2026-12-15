@@ -4,7 +4,10 @@ export function sessionYears(session: string): [string, string] | null {
   return m && Number(m[2]) === Number(m[1]) + 1 ? [m[1], m[2]] : null;
 }
 
-/** Recent academic sessions for dropdowns, newest first: ["2026-2027", "2025-2026", …]. */
-export function recentSessions(count = 6, from = new Date().getFullYear()): string[] {
-  return Array.from({ length: count }, (_, i) => `${from - i}-${from - i + 1}`);
+/** Oldest academic session offered in the portal dropdowns: 2018-2019. */
+export const FIRST_SESSION_YEAR = 2018;
+
+/** Academic sessions for dropdowns, newest first: ["2026-2027", …, "2018-2019"]. Grows by one each year. */
+export function academicSessions(from = new Date().getFullYear()): string[] {
+  return Array.from({ length: Math.max(1, from - FIRST_SESSION_YEAR + 1) }, (_, i) => `${from - i}-${from - i + 1}`);
 }

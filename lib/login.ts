@@ -25,7 +25,7 @@ export async function login(req: NextRequest, role: Role) {
 
   const valid = await bcrypt.compare(data.password, row?.password_hash ?? DUMMY_HASH);
   if (!row || !valid) return fail("Wrong username or password.", 401);
-  if (!row.is_active) return fail("This account is disabled. Contact the IVEC office.", 403);
+  if (!row.is_active) return fail("This account is disabled. Contact the Indian Technical Vocational and Training Education Council office.", 403);
 
   const token = await signSession({ sub: row.id, role, name: row.name || row.username || "" });
   const res = NextResponse.json({ ok: true });

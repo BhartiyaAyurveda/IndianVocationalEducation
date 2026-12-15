@@ -6,7 +6,7 @@ import { courses, getCourse } from "@/data/courses";
 import { api } from "@/components/portal/api";
 import { courseName } from "@/components/portal/courseName";
 import { usePortal } from "@/components/portal/PortalProvider";
-import { recentSessions, sessionYears } from "@/lib/session-years";
+import { academicSessions, sessionYears } from "@/lib/session-years";
 import { Alert, Button, Card, Field, Input, LinkButton, Loading, Modal, PageHeader, Select, Table, td } from "@/components/portal/ui";
 
 type Session = { id: string; course_slug: string; year_no: number; academic_session: string; session_label: string; exam_year_label: string; entry_count: number };
@@ -84,7 +84,7 @@ export default function ExamsPage() {
             <Select value={form.year_no} onChange={(e) => setForm({ ...form, year_no: e.target.value })} options={Array.from({ length: years }, (_, i) => ({ value: String(i + 1), label: t.subjects.yearN(i + 1) }))} />
           </Field>
           <Field label={t.fields.session}>
-            <Select required value={form.academic_session} onChange={(e) => setSession(e.target.value)} placeholder="—" options={recentSessions(6, new Date().getFullYear()).map((s) => ({ value: s, label: s }))} />
+            <Select required value={form.academic_session} onChange={(e) => setSession(e.target.value)} placeholder="—" options={academicSessions().map((s) => ({ value: s, label: s }))} />
           </Field>
           <Field label={t.exams.sessionLabel} hint={t.exams.sessionLabelHint}>
             <Input required value={form.session_label} className="uppercase" onChange={(e) => setForm({ ...form, session_label: e.target.value.toUpperCase() })} />

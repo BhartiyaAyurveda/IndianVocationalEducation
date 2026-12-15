@@ -2,7 +2,7 @@ import { ic, tone, type Field, type Link, type NavItem } from "./helpers";
 
 export const en = {
   meta: {
-    title: "IVEC | Indian Vocational Education Council",
+    title: "Indian Technical Vocational and Training Education Council",
     description:
       "A national platform for vocational education, skill development and industry-oriented training across India.",
   },
@@ -11,6 +11,8 @@ export const en = {
     home: "Home",
     duration: "Duration",
     eligibility: "Eligibility",
+    courseId: "Course ID",
+    language: "Language",
     category: "Category",
     mode: "Mode of training",
     viewDetails: "View details",
@@ -34,7 +36,7 @@ export const en = {
     language: "Language",
   },
 
-  header: { homeLabel: "IVEC home" },
+  header: { homeLabel: "Home" },
 
   nav: {
     home: "Home",
@@ -44,7 +46,7 @@ export const en = {
     closeMenu: "Close menu",
     items: [
       {
-        label: "About IVEC",
+        label: "About Us",
         href: "/about",
         children: [
           { label: "Overview", href: "/about" },
@@ -100,7 +102,7 @@ export const en = {
   /* ───────────── Landing page ───────────── */
 
   hero: {
-    kicker: "IVEC",
+    kicker: "Indian Technical Vocational and Training Education Council",
     titleA: "Bridging Education",
     titleB: "with Employability",
     text: "A national platform for vocational education, skill development and industry-oriented training.",
@@ -116,8 +118,8 @@ export const en = {
   ],
 
   aboutSection: {
-    eyebrow: "About IVEC",
-    title: "Indian Vocational Education Council (IVEC)",
+    eyebrow: "About Us",
+    title: "Indian Technical Vocational and Training Education Council",
     text: "A national-level body committed to promoting and strengthening vocational education and training across India, with a focus on skill development, employability and inclusive growth.",
     knowMore: "Know More",
     photos: [
@@ -153,9 +155,9 @@ export const en = {
   ],
 
   whySection: {
-    title: "Why Choose IVEC?",
+    title: "Why Choose the Indian Technical Vocational and Training Education Council?",
     text: "A trusted national platform for quality vocational education and skill development.",
-    imageAlt: "IVEC campus building with the Indian flag",
+    imageAlt: "Campus building of the Indian Technical Vocational and Training Education Council with the Indian flag",
   },
 
   whyChoose: [
@@ -225,12 +227,12 @@ export const en = {
   ] as { name: string; sub: string; logo?: string }[],
 
   footer: {
-    orgName: "Indian Vocational Education Council (IVEC)",
-    orgNameHi: "राष्ट्रीय व्यावसायिक शिक्षा और प्रशिक्षण परिषद",
+    orgName: "Indian Technical Vocational and Training Education Council",
+    orgNameHi: "भारतीय तकनीकी व्यावसायिक एवं प्रशिक्षण शिक्षा परिषद",
     tagline: "(A National Council for Vocational Education and Training)",
     quickTitle: "Quick Links",
     quick: [
-      { label: "About IVEC", href: "/about" },
+      { label: "About Us", href: "/about" },
       { label: "Courses", href: "/courses" },
       { label: "Affiliation", href: "/affiliation" },
       { label: "Student Services", href: "/student-zone" },
@@ -245,7 +247,7 @@ export const en = {
     ] as Link[],
     contactTitle: "Contact Us",
     address: "New Delhi, India",
-    copyright: "© 2026 Indian Vocational Education Council (IVEC). All Rights Reserved.",
+    copyright: "© 2026 Indian Technical Vocational and Training Education Council. All Rights Reserved.",
     legal: [
       { label: "Privacy Policy", href: "/privacy-policy" },
       { label: "Terms & Conditions", href: "/terms" },
@@ -269,9 +271,9 @@ export const en = {
   /* ───────────── Inner pages ───────────── */
 
   aboutPage: {
-    title: "About IVEC",
+    title: "About the Indian Technical Vocational and Training Education Council",
     intro:
-      "Indian Vocational Education Council (IVEC) is an autonomous organisation working to make quality vocational education and skill training accessible to every learner in India.",
+      "The Indian Technical Vocational and Training Education Council is an autonomous organisation working to make quality vocational education and skill training accessible to every learner in India.",
     toc: [
       { label: "Who We Are", href: "#overview" },
       { label: "Vision & Mission", href: "#vision" },
@@ -284,14 +286,14 @@ export const en = {
       eyebrow: "Who We Are",
       title: "An autonomous council for skill-based education",
       paras: [
-        "IVEC designs job-oriented diploma and certificate programmes, affiliates training centres that meet its standards, conducts examinations and awards certificates.",
-        "As an autonomous body, IVEC is governed by its own Governing Body. It sets its own curriculum, examination and certification standards, and reviews them regularly with academic and industry experts so that what students learn matches what employers need.",
-        "Through a growing network of affiliated study centres, IVEC brings practical, affordable training closer to learners in towns and villages — including school pass-outs, working youth and women seeking self-employment.",
+        "The Indian Technical Vocational and Training Education Council designs job-oriented diploma and certificate programmes, affiliates training centres that meet its standards, conducts examinations and awards certificates.",
+        "As an autonomous body, the Indian Technical Vocational and Training Education Council is governed by its own Governing Body. It sets its own curriculum, examination and certification standards, and reviews them regularly with academic and industry experts so that what students learn matches what employers need.",
+        "Through a growing network of affiliated study centres, the Indian Technical Vocational and Training Education Council brings practical, affordable training closer to learners in towns and villages — including school pass-outs, working youth and women seeking self-employment.",
       ],
       facts: [
         { icon: ic("landmark"), label: "Autonomous Body", text: "Own governing, academic and examination bodies" },
         { icon: ic("network"), label: "Centre Network", text: "Training delivered through affiliated study centres" },
-        { icon: ic("certificate"), label: "Recognised Certificates", text: "Marksheet and certificate issued by IVEC" },
+        { icon: ic("certificate"), label: "Recognised Certificates", text: "Marksheet and certificate issued by the Indian Technical Vocational and Training Education Council" },
         { icon: ic("briefcase"), label: "Job-Oriented", text: "Practical, skill-first course design" },
       ],
     },
@@ -311,7 +313,7 @@ export const en = {
     },
     functions: {
       title: "Objectives & Functions",
-      text: "What IVEC does, from course design to the certificate in a student’s hand.",
+      text: "What the Indian Technical Vocational and Training Education Council does, from course design to the certificate in a student’s hand.",
       items: [
         { icon: ic("book"), title: "Curriculum Development", text: "Designing course structures, syllabi and learning outcomes with subject and industry experts." },
         { icon: ic("landmark"), title: "Affiliation of Centres", text: "Inspecting and affiliating study centres that meet infrastructure, faculty and quality norms." },
@@ -325,26 +327,26 @@ export const en = {
       title: "How Certification Works",
       text: "A simple, transparent path from admission to a certificate.",
       steps: [
-        { title: "Enrol", text: "Take admission in a course at an IVEC-affiliated study centre." },
-        { title: "Train", text: "Attend classroom and practical sessions as per the IVEC syllabus." },
-        { title: "Assessment", text: "Appear for theory and practical examinations conducted by IVEC." },
-        { title: "Certificate", text: "Successful candidates receive a marksheet and certificate from IVEC." },
+        { title: "Enrol", text: "Take admission in a course at a study centre affiliated to the Indian Technical Vocational and Training Education Council." },
+        { title: "Train", text: "Attend classroom and practical sessions as per the Indian Technical Vocational and Training Education Council syllabus." },
+        { title: "Assessment", text: "Appear for theory and practical examinations conducted by the Indian Technical Vocational and Training Education Council." },
+        { title: "Certificate", text: "Successful candidates receive a marksheet and certificate from the Indian Technical Vocational and Training Education Council." },
         { title: "Result", text: "Check your admit card and result online with your roll number." },
       ],
     },
     chairman: {
       title: "Chairman’s Message",
       message: [
-        "Skills are the most direct bridge between education and a dignified livelihood. Every year, lakhs of young people complete school without a clear path to work. IVEC exists to give them that path — through courses that are practical, affordable and close to home.",
+        "Skills are the most direct bridge between education and a dignified livelihood. Every year, lakhs of young people complete school without a clear path to work. The Indian Technical Vocational and Training Education Council exists to give them that path — through courses that are practical, affordable and close to home.",
         "Our promise to students is simple: learn real skills, be assessed fairly, and receive a certificate that you can be proud of and that is earned on merit. Our promise to our study centres is equally simple: clear standards, honest support and a partnership that grows with you.",
         "I invite every learner, parent, educator and industry partner to join us in building a skilled and self-reliant India.",
       ],
       signoff: "Chairman",
-      org: "Indian Vocational Education Council",
+      org: "Indian Technical Vocational and Training Education Council",
     },
     governance: {
       title: "Governing Body",
-      text: "IVEC functions through the following bodies, each with a clear responsibility.",
+      text: "The Indian Technical Vocational and Training Education Council functions through the following bodies, each with a clear responsibility.",
       items: [
         { icon: ic("landmark"), title: "Governing Council", text: "Sets policy, approves budgets and oversees the overall functioning of the Council." },
         { icon: ic("book"), title: "Academic Council", text: "Approves courses, syllabi and learning outcomes, and reviews them regularly." },
@@ -362,7 +364,7 @@ export const en = {
     infoTitle: "Before you apply",
     info: [
       "Minimum eligibility for most courses is 10th pass; PGDCA requires graduation.",
-      "Training is delivered at IVEC-affiliated study centres, with practical sessions.",
+      "Training is delivered at study centres affiliated to the Indian Technical Vocational and Training Education Council, with practical sessions.",
     ],
     learn: "What you will learn",
     careers: "Career opportunities",
@@ -373,20 +375,20 @@ export const en = {
     backToCourses: "All courses",
     modeValue: "Classroom + practical training at an affiliated study centre",
     certificate: "Certificate",
-    certificateValue: "Diploma / marksheet issued by IVEC",
+    certificateValue: "Diploma / marksheet issued by the Indian Technical Vocational and Training Education Council",
   },
 
   affiliationPage: {
     title: "Affiliation",
     intro:
-      "Partner with IVEC to run job-oriented courses at your institute, coaching centre or training facility.",
-    benefitsTitle: "Benefits of IVEC affiliation",
+      "Partner with the Indian Technical Vocational and Training Education Council to run job-oriented courses at your institute, coaching centre or training facility.",
+    benefitsTitle: "Benefits of affiliation with the Indian Technical Vocational and Training Education Council",
     benefits: [
       { icon: ic("book"), title: "Ready Curriculum", text: "Approved syllabi, course structure and teaching guidelines for every course." },
-      { icon: ic("certificate"), title: "IVEC Certificates", text: "Your students receive marksheets and certificates issued by IVEC." },
+      { icon: ic("certificate"), title: "Council Certificates", text: "Your students receive marksheets and certificates issued by the Indian Technical Vocational and Training Education Council." },
       { icon: ic("presentation"), title: "Trainer Orientation", text: "Orientation for your faculty on teaching and practical assessment." },
       { icon: ic("monitor"), title: "Centre Login", text: "Manage admissions, enrolments and exams through the centre portal." },
-      { icon: ic("badge"), title: "Brand & Marketing Support", text: "Use of IVEC affiliated-centre identity and admission material." },
+      { icon: ic("badge"), title: "Brand & Marketing Support", text: "Use of the Indian Technical Vocational and Training Education Council affiliated-centre identity and admission material." },
       { icon: ic("briefcase"), title: "Business Guidance", text: "Support to grow enrolments and run the centre sustainably." },
     ],
     requirementsTitle: "Basic requirements",
@@ -487,7 +489,7 @@ export const en = {
       {
         title: "For students",
         items: [
-          "Take admission only at an IVEC-affiliated centre — ask the centre for its IVEC centre code.",
+          "Take admission only at a centre affiliated to the Indian Technical Vocational and Training Education Council — ask the centre for its centre code.",
           "Keep your enrolment number and admit card safely.",
           "Maintain at least 75% attendance to be eligible for the examination.",
           "Check notices regularly for exam dates and results.",
@@ -499,7 +501,7 @@ export const en = {
           "Enrol students within the admission window announced for each session.",
           "Follow the approved syllabus and keep attendance and practical records.",
           "Display the affiliation certificate at the centre.",
-          "Conduct examinations strictly as per IVEC instructions.",
+          "Conduct examinations strictly as per the Indian Technical Vocational and Training Education Council instructions.",
         ],
       },
     ],
@@ -508,10 +510,10 @@ export const en = {
       "Course-wise study material, practice question sets and video lessons will be made available to enrolled students through the student login.",
     faqsTitle: "Frequently Asked Questions",
     faqs: [
-      { q: "Who can take admission in IVEC courses?", a: "Most diploma courses need a 10th pass. PGDCA requires graduation. Check the eligibility shown on each course page." },
-      { q: "Where are classes held?", a: "Classes and practical training are held at IVEC-affiliated study centres. Contact us to find a centre near you." },
-      { q: "How can my institute become an IVEC study centre?", a: "Apply through the Affiliation page. Our team will guide you through documents, inspection and approval." },
-      { q: "Is IVEC an autonomous body?", a: "Yes. IVEC functions as an autonomous council with its own governing, academic and examination bodies." },
+      { q: "Who can take admission in courses of the Indian Technical Vocational and Training Education Council?", a: "Most diploma courses need a 10th pass. PGDCA requires graduation. Check the eligibility shown on each course page." },
+      { q: "Where are classes held?", a: "Classes and practical training are held at study centres affiliated to the Indian Technical Vocational and Training Education Council. Contact us to find a centre near you." },
+      { q: "How can my institute become a study centre of the Indian Technical Vocational and Training Education Council?", a: "Apply through the Affiliation page. Our team will guide you through documents, inspection and approval." },
+      { q: "Is the Indian Technical Vocational and Training Education Council an autonomous body?", a: "Yes. The Indian Technical Vocational and Training Education Council functions as an autonomous council with its own governing, academic and examination bodies." },
     ],
   },
 
@@ -548,18 +550,18 @@ export const en = {
     terms: {
       title: "Terms & Conditions",
       sections: [
-        { h: "Use of this website", p: "The content of this website is for general information about IVEC, its courses and services. It may be updated without notice." },
+        { h: "Use of this website", p: "The content of this website is for general information about the Indian Technical Vocational and Training Education Council, its courses and services. It may be updated without notice." },
         { h: "Courses", p: "Course structure and eligibility may change. The details confirmed by your study centre at the time of admission apply." },
         { h: "Certificates", p: "Certificates are issued only to candidates who complete the course and pass the examination through an affiliated study centre." },
-        { h: "Intellectual property", p: "Text, logos and material on this website may not be reproduced without written permission from IVEC." },
+        { h: "Intellectual property", p: "Text, logos and material on this website may not be reproduced without written permission from the Indian Technical Vocational and Training Education Council." },
       ],
     },
     disclaimer: {
       title: "Disclaimer",
       sections: [
         { h: "Accuracy", p: "We try to keep the information on this website accurate and up to date, but it is provided “as is”. Please confirm important details with us before acting on them." },
-        { h: "External links", p: "Links to other websites are given for convenience only. IVEC is not responsible for their content." },
-        { h: "Fraud warning", p: "IVEC does not issue certificates without admission, training and examination. Beware of agents promising certificates otherwise, and report them to us." },
+        { h: "External links", p: "Links to other websites are given for convenience only. The Indian Technical Vocational and Training Education Council is not responsible for their content." },
+        { h: "Fraud warning", p: "The Indian Technical Vocational and Training Education Council does not issue certificates without admission, training and examination. Beware of agents promising certificates otherwise, and report them to us." },
       ],
     },
   },

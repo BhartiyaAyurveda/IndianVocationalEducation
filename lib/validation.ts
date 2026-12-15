@@ -103,7 +103,13 @@ export const resultLookupSchema = z.object({
 });
 
 export const studentLookupSchema = z.object({
-  enrollment_no: z.string().trim().toUpperCase().regex(/^[A-Z0-9]{6,20}$/, "check the enrollment number"),
+  enrollment_no: z
+    .string()
+    .trim()
+    .toUpperCase()
+    .regex(/^[A-Z0-9]{6,20}$/, "check the enrollment number")
+    // Numbers printed before the rename start with IVEC; they now live under ITVTEC.
+    .transform((v) => v.replace(/^IVEC(?=\d)/, "ITVTEC")),
   dob: z.string().regex(/^\d{4}-\d{2}-\d{2}$/, "date of birth"),
   year_no: z.coerce.number().int().min(1).max(6),
 });

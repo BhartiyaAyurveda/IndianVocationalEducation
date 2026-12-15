@@ -2,11 +2,11 @@
 import { collegeLine, type DocCollege } from "@/lib/document-types";
 
 export const ORG = {
-  en: "INDIAN VOCATIONAL EDUCATION COUNCIL",
-  hi: "राष्ट्रीय व्यावसायिक शिक्षा और प्रशिक्षण परिषद",
+  en: "INDIAN TECHNICAL VOCATIONAL AND TRAINING EDUCATION COUNCIL",
+  hi: "भारतीय तकनीकी व्यावसायिक एवं प्रशिक्षण शिक्षा परिषद",
   tagline: "(A National Council for Vocational Education and Training)",
 };
-const LOGO = "/logos/ivec-logo-512.png";
+const LOGO = "/logos/logo-512.png";
 
 /** One A4 sheet with the faint logo watermark. `stamp` adds a diagonal word (e.g. PREVIEW). */
 export function A4({ children, stamp }: { children: React.ReactNode; stamp?: string }) {
@@ -28,10 +28,10 @@ export function Letterhead() {
   return (
     <header className="flex items-center gap-4 border-b-[3px] border-maroon pb-2.5">
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img src={LOGO} alt="IVEC" className="h-[22mm] w-[22mm] shrink-0" />
+      <img src={LOGO} alt="Indian Technical Vocational and Training Education Council" className="h-[22mm] w-[22mm] shrink-0" />
       <div className="flex-1 text-center">
-        <p className="font-serif text-[21px] font-black tracking-wide text-navy">{ORG.en}</p>
-        <p lang="hi" className="font-hindi text-[16px] font-bold text-maroon">{ORG.hi}</p>
+        <p className="font-serif text-[18px] font-black leading-[1.2] tracking-wide text-navy">{ORG.en}</p>
+        <p lang="hi" className="font-hindi text-[15px] font-bold text-maroon">{ORG.hi}</p>
         <p className="mt-0.5 text-[10px] text-slate-600">{ORG.tagline}</p>
       </div>
       <div className="w-[22mm] shrink-0" />

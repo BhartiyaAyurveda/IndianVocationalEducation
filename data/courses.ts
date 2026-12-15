@@ -1,4 +1,4 @@
-// Course catalogue (source list: 16 courses across 4 categories). Text is kept per language.
+// Course catalogue (17 courses across 4 categories). Text is kept per language.
 import type { IconName } from "@/components/Icon";
 import type { Locale } from "@/i18n/config";
 
@@ -49,8 +49,15 @@ export const categories: { id: CategoryId; icon: IconName; name: L; text: L }[] 
 export type Course = {
   slug: string;
   abbr: string;
+  /** Official course ID, e.g. "CHM/Q1001". */
+  code?: string;
   category: CategoryId;
+  /** Exam years (portal subjects, admit cards). A course shorter than a year still has 1. */
   years: number;
+  /** Shown as the duration instead of `years` for courses shorter than a year. */
+  months?: number;
+  /** Language(s) of teaching and exams. */
+  medium?: L;
   eligibility: L;
   name: L;
   summary: L;
@@ -325,6 +332,30 @@ export const courses: Course[] = [
     },
   },
 
+  {
+    slug: "certificate-hotel-management",
+    abbr: "CHM",
+    code: "CHM/Q1001",
+    category: "vocational",
+    years: 1,
+    months: 6,
+    eligibility: { en: "10th pass (High School) or equivalent", hi: "10वीं उत्तीर्ण (हाई स्कूल) या समकक्ष" },
+    medium: { en: "English, Hindi", hi: "अंग्रेज़ी, हिंदी" },
+    name: { en: "Certificate in Hotel Management", hi: "सर्टिफ़िकेट इन होटल मैनेजमेंट" },
+    summary: {
+      en: "A six-month certificate course that introduces the hotel industry and trains you in the kitchen, food & beverage service, housekeeping and the front office.",
+      hi: "छह माह का सर्टिफ़िकेट पाठ्यक्रम, जो होटल उद्योग से परिचय कराता है और किचन, फ़ूड एंड बेवरेज सर्विस, हाउसकीपिंग तथा फ़्रंट ऑफ़िस का प्रशिक्षण देता है।",
+    },
+    learn: {
+      en: ["Introduction to Hotel Management", "Food Production and Kitchen Management", "Food and Beverage Services", "Housekeeping Management", "Front Office Operations"],
+      hi: ["होटल मैनेजमेंट का परिचय", "फ़ूड प्रोडक्शन एवं किचन मैनेजमेंट", "फ़ूड एंड बेवरेज सर्विसेज़", "हाउसकीपिंग मैनेजमेंट", "फ़्रंट ऑफ़िस ऑपरेशंस"],
+    },
+    careers: {
+      en: ["Front office assistant", "Kitchen assistant / commis", "Steward / F&B service staff", "Housekeeping attendant"],
+      hi: ["फ़्रंट ऑफ़िस सहायक", "किचन सहायक / कमी", "स्टीवर्ड / एफ़ एंड बी सर्विस स्टाफ़", "हाउसकीपिंग अटेंडेंट"],
+    },
+  },
+
   /* ── Teacher Training ── */
   {
     slug: "ntt",
@@ -394,7 +425,8 @@ export const getCourse = (slug: string) => courses.find((c) => c.slug === slug);
 export const getCategory = (id: CategoryId) => categories.find((c) => c.id === id)!;
 export const coursesIn = (id: CategoryId) => courses.filter((c) => c.category === id);
 
-export function durationLabel(years: number, lang: Locale) {
+export function durationLabel({ years, months }: Pick<Course, "years" | "months">, lang: Locale) {
+  if (months) return lang === "hi" ? `${months} माह` : `${months} ${months === 1 ? "Month" : "Months"}`;
   if (lang === "hi") return `${years} वर्ष`;
   return `${years} ${years === 1 ? "Year" : "Years"}`;
 }

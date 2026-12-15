@@ -1,7 +1,7 @@
 import { db } from "./db";
 import { sessionYears } from "./session-years";
 
-/** Last two digits of the centre code ("IVEC-1001" → "01"), padded when it has fewer. */
+/** Last two digits of the centre code ("1001" → "01"), padded when it has fewer. */
 export function centerDigits(centerCode: string): string {
   return centerCode.replace(/\D/g, "").slice(-2).padStart(2, "0");
 }
@@ -21,11 +21,14 @@ async function nextCounter(prefix: string): Promise<number> {
   return data;
 }
 
-/** IVEC + centre code (2) + session (2+2) + counter: IVEC01232401. */
+/** Enrollment numbers start with this. Before 2026-12-15 they started with "IVEC" (see migrations/004). */
+export const ENROLLMENT_PREFIX = "ITVTEC";
+
+/** ITVTEC + centre code (2) + session (2+2) + counter: ITVTEC01232401. */
 export async function nextEnrollmentNo(centerCode: string, academicSession: string): Promise<string> {
   const years = sessionYears(academicSession);
   if (!years) throw new Error("bad session");
-  const prefix = `IVEC${centerDigits(centerCode)}${years[0].slice(-2)}${years[1].slice(-2)}`;
+  const prefix = `${ENROLLMENT_PREFIX}${centerDigits(centerCode)}${years[0].slice(-2)}${years[1].slice(-2)}`;
   return prefix + String(await nextCounter(prefix)).padStart(2, "0");
 }
 

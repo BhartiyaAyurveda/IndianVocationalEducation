@@ -97,7 +97,7 @@ export function BlankEnrollmentForm() {
       <Box title={<>6. Declaration <Hi>/ घोषणा</Hi></>}>
         <p className="text-[9.5px]">
           I hereby declare that all the information furnished above is true and correct to the best of my knowledge. I understand that my enrollment is provisional
-          and subject to verification of documents by the Indian Vocational Education Council.
+          and subject to verification of documents by the Indian Technical Vocational and Training Education Council.
         </p>
       </Box>
 

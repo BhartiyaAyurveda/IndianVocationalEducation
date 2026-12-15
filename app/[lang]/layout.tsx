@@ -26,7 +26,7 @@ export async function generateStaticParams() {
 export async function generateMetadata(): Promise<Metadata> {
   const t = await getDictionary();
   return {
-    title: { default: t.meta.title, template: `%s | IVEC` },
+    title: { default: t.meta.title, template: `%s | Indian Technical Vocational and Training Education Council` },
     description: t.meta.description,
   };
 }

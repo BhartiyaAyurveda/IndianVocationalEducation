@@ -21,7 +21,7 @@ export async function GET(req: NextRequest) {
   return ok({ registrations: data });
 }
 
-/** New student: gets an enrollment number at once (IVEC + centre digits + session + counter) and waits for approval. */
+/** New student: gets an enrollment number at once (ITVTEC + centre digits + session + counter) and waits for approval. */
 export async function POST(req: NextRequest) {
   const college = await getCollege(req);
   if (!college) return unauthorized();

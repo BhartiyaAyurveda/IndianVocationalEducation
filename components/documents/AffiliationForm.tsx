@@ -11,7 +11,7 @@ export function AffiliationForm() {
           COLLEGE / INSTITUTE AFFILIATION APPLICATION FORM
         </DocTitle>
         <p className="mt-3 rounded border-l-4 border-saffron bg-cream px-3 py-1.5 text-[10px]">
-          Please fill this form in <strong>BLOCK CAPITAL LETTERS</strong> and return it with the documents listed on Page 2 to the IVEC office, together with your
+          Please fill this form in <strong>BLOCK CAPITAL LETTERS</strong> and return it with the documents listed on Page 2 to the Indian Technical Vocational and Training Education Council office, together with your
           contact details for correspondence.
         </p>
 
@@ -84,7 +84,7 @@ export function AffiliationForm() {
         <Box title="8. Declaration">
           <p>
             I / We, the undersigned, hereby declare that the information furnished above is true and correct to the best of my / our knowledge. I / We understand
-            that affiliation granted by the Indian Vocational Education Council is subject to verification of the above particulars and continued compliance with
+            that affiliation granted by the Indian Technical Vocational and Training Education Council is subject to verification of the above particulars and continued compliance with
             the Council&apos;s norms, and may be withdrawn in case of any false information or violation.
           </p>
           <div className="mt-14 grid grid-cols-3 gap-8 text-center font-bold text-navy">
@@ -111,7 +111,7 @@ export function AffiliationForm() {
             <li>– Submission of this form does not guarantee affiliation; it will be reviewed and verified by the Council.</li>
             <li>– The Council may seek additional documents or conduct a physical inspection before taking a decision.</li>
             <li>– Incomplete applications or applications without the required enclosures may be returned unprocessed.</li>
-            <li>– For queries, contact the IVEC office using the details on the IVEC website.</li>
+            <li>– For queries, contact the Indian Technical Vocational and Training Education Council office using the details on the Council’s website.</li>
           </ul>
         </Box>
       </A4>

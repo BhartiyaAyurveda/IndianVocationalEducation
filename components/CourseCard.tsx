@@ -20,7 +20,7 @@ export function CourseCard({ course: c, lang, t }: { course: Course; lang: Local
           <div className="flex items-center gap-1.5">
             <Clock className="h-3.5 w-3.5 text-maroon" aria-hidden="true" />
             <dt className="sr-only">{t.duration}</dt>
-            <dd>{durationLabel(c.years, lang)}</dd>
+            <dd>{durationLabel(c, lang)}</dd>
           </div>
           <div className="flex items-center gap-1.5">
             <GraduationCap className="h-3.5 w-3.5 text-maroon" aria-hidden="true" />

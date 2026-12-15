@@ -31,7 +31,7 @@ export async function PUT(req: NextRequest, ctx: RouteContext<"/api/college/regi
     .maybeSingle();
   if (!current) return fail("Not found.", 404);
   if (current.status !== "pending" && current.status !== "query")
-    return fail("This application can no longer be edited. Contact the IVEC office for corrections.", 409);
+    return fail("This application can no longer be edited. Contact the Indian Technical Vocational and Training Education Council office for corrections.", 409);
 
   const { error: upErr } = await db
     .from("student_registrations")

@@ -53,7 +53,7 @@ export function PortalShell({ area, children }: { area: Area; children: React.Re
       <header className="sticky top-0 z-40 border-b-4 border-saffron bg-navy text-white shadow-md print:hidden">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-4 px-4 py-2.5 sm:px-6">
           <Link href={base} className="flex items-center gap-3">
-            <Image src="/logos/ivec-logo.png" alt="IVEC logo" width={44} height={44} className="h-10 w-10 sm:h-11 sm:w-11" />
+            <Image src="/logos/logo.png" alt="Indian Technical Vocational and Training Education Council logo" width={44} height={44} className="h-10 w-10 sm:h-11 sm:w-11" />
             <div className="leading-tight">
               <p className="text-xs font-black uppercase tracking-wide sm:text-sm">{t.common.council}</p>
               <p className="text-[11px] text-saffron sm:text-xs">{area === "admin" ? t.common.adminPortal : t.common.collegePortal}</p>

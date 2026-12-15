@@ -2,12 +2,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { getDictionary, getLang, href } from "@/i18n";
 
-/** IVEC logo (round seal, transparent PNG). Size it with a height class; it stays square. */
+/** Council logo (round seal, transparent PNG). Size it with a height class; it stays square. */
 export function Logo({ className = "" }: { className?: string }) {
   return (
     <Image
-      src="/logos/ivec-logo.png"
-      alt="IVEC logo"
+      src="/logos/logo.png"
+      alt="Indian Technical Vocational and Training Education Council logo"
       width={160}
       height={160}
       priority
@@ -23,14 +23,14 @@ export async function Header() {
   return (
     <header className="border-b border-slate-200 bg-white">
       <div className="flex container-x items-center justify-between gap-4 py-3">
-        <Link href={href(lang)} aria-label={t.header.homeLabel} className="flex items-center gap-3">
+        <Link href={href(lang)} aria-label={t.header.homeLabel} className="flex min-w-0 items-center gap-3">
           <Logo className="h-14 sm:h-16" />
-          <div className="leading-tight">
-            <p lang="hi" className="font-hindi text-sm font-bold text-maroon sm:text-lg">
-              राष्ट्रीय व्यावसायिक शिक्षा और प्रशिक्षण परिषद
+          <div className="min-w-0 leading-tight">
+            <p lang="hi" className="font-hindi text-[13px] font-bold text-maroon sm:text-lg">
+              भारतीय तकनीकी व्यावसायिक एवं प्रशिक्षण शिक्षा परिषद
             </p>
-            <p lang="en" className="font-serif text-base font-black text-navy sm:text-xl">
-              Indian Vocational Education Council
+            <p lang="en" className="font-serif text-sm font-black text-navy sm:text-xl">
+              Indian Technical Vocational and Training Education Council
             </p>
             <p lang="en" className="hidden text-xs text-slate-600 sm:block">
               (A National Council for Vocational Education and Training)

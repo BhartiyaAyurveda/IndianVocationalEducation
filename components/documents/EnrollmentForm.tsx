@@ -82,7 +82,7 @@ export function EnrollmentForm({ d }: { d: EnrollmentFormData }) {
       <Box title="5. Declaration">
         <p className="text-[9.5px]">
           I hereby declare that all the information furnished above is true and correct to the best of my knowledge. I understand that my enrollment is
-          provisional and subject to verification of documents by the Indian Vocational Education Council, and may be cancelled if any information is found false.
+          provisional and subject to verification of documents by the Indian Technical Vocational and Training Education Council, and may be cancelled if any information is found false.
         </p>
         <p lang="hi" className="mt-1 font-hindi text-[9.5px]">
           मैं घोषणा करता/करती हूँ कि ऊपर दी गई सभी जानकारी मेरी जानकारी के अनुसार सत्य एवं सही है। मैं समझता/समझती हूँ कि मेरा नामांकन अनंतिम है और दस्तावेज़ों के सत्यापन के अधीन है।
@@ -106,7 +106,7 @@ export const DECLARATION_POINTS: [string, string][] = [
   ["All the information given in my enrollment form and all documents submitted by me are true, correct and genuine.", "मेरे नामांकन प्रपत्र में दी गई सभी जानकारी और मेरे द्वारा जमा किए गए सभी दस्तावेज़ सत्य, सही और वास्तविक हैं।"],
   ["I fulfil the eligibility conditions of the course and my educational certificates are issued by recognised boards / universities.", "मैं पाठ्यक्रम की पात्रता शर्तें पूरी करता/करती हूँ और मेरे शैक्षिक प्रमाणपत्र मान्यता प्राप्त बोर्ड / विश्वविद्यालय द्वारा जारी किए गए हैं।"],
   ["I am not enrolled in any other regular course at the same time that conflicts with this course.", "मैं इसी समय किसी अन्य ऐसे नियमित पाठ्यक्रम में नामांकित नहीं हूँ जो इस पाठ्यक्रम से टकराता हो।"],
-  ["I will attend classes and practical training regularly, maintain at least 75% attendance, and follow the rules of my institute and of IVEC.", "मैं कक्षाओं और प्रायोगिक प्रशिक्षण में नियमित रूप से उपस्थित रहूँगा/रहूँगी, कम से कम 75% उपस्थिति बनाए रखूँगा/रखूँगी, तथा संस्थान और IVEC के नियमों का पालन करूँगा/करूँगी।"],
+  ["I will attend classes and practical training regularly, maintain at least 75% attendance, and follow the rules of my institute and of the Indian Technical Vocational and Training Education Council.", "मैं कक्षाओं और प्रायोगिक प्रशिक्षण में नियमित रूप से उपस्थित रहूँगा/रहूँगी, कम से कम 75% उपस्थिति बनाए रखूँगा/रखूँगी, तथा संस्थान और भारतीय तकनीकी व्यावसायिक एवं प्रशिक्षण शिक्षा परिषद के नियमों का पालन करूँगा/करूँगी।"],
   ["If any information or document is found false at any stage, my enrollment, examination and result may be cancelled, and I alone will be responsible for it.", "यदि किसी भी स्तर पर कोई जानकारी या दस्तावेज़ गलत पाया जाता है, तो मेरा नामांकन, परीक्षा और परिणाम निरस्त किया जा सकता है, जिसके लिए मैं स्वयं उत्तरदायी रहूँगा/रहूँगी।"],
 ];
 

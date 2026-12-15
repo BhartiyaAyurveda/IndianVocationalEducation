@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import { courses } from "@/data/courses";
-import { recentSessions } from "@/lib/session-years";
+import { academicSessions } from "@/lib/session-years";
 import { INDIAN_STATES } from "@/lib/states";
 import { CATEGORIES, EDUCATION_LEVELS, GENDERS, registrationSchema, type RegistrationInput } from "@/lib/validation";
 import { uploadFile } from "./api";
@@ -67,7 +67,7 @@ export function RegistrationForm({
   );
   const err = (k: string) => errors[k];
 
-  const sessions = Array.from(new Set([...(f.academic_session ? [f.academic_session] : []), ...recentSessions(6, new Date().getFullYear())]));
+  const sessions = Array.from(new Set([...(f.academic_session ? [f.academic_session] : []), ...academicSessions()]));
 
   async function submit(e: React.FormEvent) {
     e.preventDefault();

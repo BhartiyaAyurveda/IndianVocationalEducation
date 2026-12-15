@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Suspense } from "react";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Award, BriefcaseBusiness, Clock, GraduationCap, Layers, MapPin } from "lucide-react";
+import { Award, BriefcaseBusiness, Clock, GraduationCap, Hash, Languages, Layers, MapPin } from "lucide-react";
 import { CheckList } from "@/components/Blocks";
 import { CourseCard } from "@/components/CourseCard";
 import { PageHero } from "@/components/PageHero";
@@ -65,8 +65,10 @@ async function CourseDetails({ params }: { params: Promise<{ slug: string }> }) 
   const related = coursesIn(course.category).filter((c) => c.slug !== course.slug);
 
   const facts = [
-    { icon: Clock, label: t.common.duration, value: durationLabel(course.years, lang) },
+    ...(course.code ? [{ icon: Hash, label: t.common.courseId, value: course.code }] : []),
+    { icon: Clock, label: t.common.duration, value: durationLabel(course, lang) },
     { icon: GraduationCap, label: t.common.eligibility, value: course.eligibility[lang] },
+    ...(course.medium ? [{ icon: Languages, label: t.common.language, value: course.medium[lang] }] : []),
     { icon: Layers, label: t.common.category, value: category.name[lang] },
     { icon: MapPin, label: t.common.mode, value: p.modeValue },
     { icon: Award, label: p.certificate, value: p.certificateValue },
