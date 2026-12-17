@@ -70,12 +70,6 @@ body {
   }
 }
 
-/* Desktop hero sketch: fade its top and left edges into the white page */
-@utility hero-fade {
-  mask-image: linear-gradient(to right, transparent, #000 22%), linear-gradient(to bottom, transparent, #000 14%);
-  mask-composite: intersect;
-}
-
 /* In the components layer so utilities like `hidden` can still override them */
 @layer components {
   /* Saffron-white-green underline used next to section headings */

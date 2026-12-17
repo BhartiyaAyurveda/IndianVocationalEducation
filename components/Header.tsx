@@ -33,7 +33,7 @@ export async function Header() {
               Indian Technical Vocational and Training Education Council
             </p>
             <p lang="en" className="hidden text-xs text-slate-600 sm:block">
-              (A National Council for Vocational Education and Training)
+              (An Autonomous Body for Vocational Education and Training)
             </p>
           </div>
         </Link>

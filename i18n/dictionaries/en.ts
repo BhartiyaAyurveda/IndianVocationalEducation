@@ -229,7 +229,7 @@ export const en = {
   footer: {
     orgName: "Indian Technical Vocational and Training Education Council",
     orgNameHi: "भारतीय तकनीकी व्यावसायिक एवं प्रशिक्षण शिक्षा परिषद",
-    tagline: "(A National Council for Vocational Education and Training)",
+    tagline: "(An Autonomous Body for Vocational Education and Training)",
     quickTitle: "Quick Links",
     quick: [
       { label: "About Us", href: "/about" },
@@ -284,7 +284,7 @@ export const en = {
     ] as Link[],
     overview: {
       eyebrow: "Who We Are",
-      title: "An autonomous council for skill-based education",
+      title: "An autonomous body for skill-based education",
       paras: [
         "The Indian Technical Vocational and Training Education Council designs job-oriented diploma and certificate programmes, affiliates training centres that meet its standards, conducts examinations and awards certificates.",
         "As an autonomous body, the Indian Technical Vocational and Training Education Council is governed by its own Governing Body. It sets its own curriculum, examination and certification standards, and reviews them regularly with academic and industry experts so that what students learn matches what employers need.",
@@ -513,7 +513,7 @@ export const en = {
       { q: "Who can take admission in courses of the Indian Technical Vocational and Training Education Council?", a: "Most diploma courses need a 10th pass. PGDCA requires graduation. Check the eligibility shown on each course page." },
       { q: "Where are classes held?", a: "Classes and practical training are held at study centres affiliated to the Indian Technical Vocational and Training Education Council. Contact us to find a centre near you." },
       { q: "How can my institute become a study centre of the Indian Technical Vocational and Training Education Council?", a: "Apply through the Affiliation page. Our team will guide you through documents, inspection and approval." },
-      { q: "Is the Indian Technical Vocational and Training Education Council an autonomous body?", a: "Yes. The Indian Technical Vocational and Training Education Council functions as an autonomous council with its own governing, academic and examination bodies." },
+      { q: "Is the Indian Technical Vocational and Training Education Council an autonomous body?", a: "Yes. The Indian Technical Vocational and Training Education Council functions as an autonomous body with its own governing, academic and examination bodies." },
     ],
   },
 

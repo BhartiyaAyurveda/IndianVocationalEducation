@@ -26,34 +26,35 @@ export async function Hero() {
   return (
     <section aria-labelledby="hero-title" className="relative">
       {/*
-        Mobile (<md): the portrait sketch keeps its natural ratio (height = 1.777 × width). Its bottom
-        ~20% is blank paper, so it is pushed 22vw below the hero's edge to drop that gap above the stat
-        cards. The flag sits 39% down the image: 0.61 × 1.777 × 100vw ≈ 108vw above the image bottom,
-        i.e. 86vw above the hero bottom. The text block reserves that much bottom padding (+1.5rem), so
-        the flag and dome always start below the buttons, at any phone width or text size. The leafy
-        branch in the image's top corner would land on the paragraph, so the top ~30% is faded out.
-        Desktop: the landscape sketch is pinned bottom-right at its natural aspect ratio,
-        so the dome, flag and whole building always stay in view.
-        The hero's min-height tracks the sketch's height (width ÷ 1.78) so its top is never clipped;
+        Mobile (<md): the portrait emblem keeps its natural ratio (height = 1.777 × width). Its top ~43%
+        is blank white, its bottom ~4% too, so it is pushed 6vw below the hero's edge. The gear's top
+        sits 43% down the image: 0.57 × 1.777 × 100vw ≈ 102vw above the image bottom, i.e. 96vw above
+        the hero bottom. The text block reserves that much bottom padding (+1.5rem), so the emblem
+        always starts below the buttons, at any phone width or text size.
+        Desktop: the landscape emblem (art in its right half, left half blank white) is pinned
+        bottom-right at its natural aspect ratio, so the whole gear always stays in view.
+        The hero's min-height tracks the image's height (width ÷ 1.78) so its top is never clipped;
         widths are capped in px so they don't grow with the root font size.
-        The sketch always bleeds to the window's right edge.
-        lg+: the hero fills the first screen below the header (≈10.8rem), clamped to 520–760px, so the
-        stat cards just peek above the fold. The sketch's width follows that height (× 1672/941), so a
-        taller hero means a bigger sketch, still never taller than the hero.
+        The image always bleeds to the window's right edge.
+        lg+: the hero fills the first screen below the header (≈10.8rem), clamped to 620–820px, so on
+        tall screens the stat cards just peek above the fold; on short ones they come on scroll.
+        xl+: the image may take up to 80% of the width (the emblem sits in its right half, clear of
+        the text). The image's width follows that height (× 1672/941), so a
+        taller hero means a bigger emblem, still never taller than the hero.
       */}
-      <div className="relative overflow-hidden md:min-h-[max(520px,min(37.2vw,650px))] lg:flex lg:min-h-(--hero-h) lg:items-center lg:[--hero-h:clamp(520px,calc(100svh-10.8rem),760px)]">
+      <div className="relative overflow-hidden md:min-h-[max(520px,min(37.2vw,650px))] lg:flex lg:min-h-(--hero-h) lg:items-center lg:[--hero-h:clamp(620px,calc(100svh-10.8rem),820px)]">
         <ArtImage
-          desktop={{ src: "/images/hero-parliament.png", width: 1672, height: 941 }}
-          mobile={{ src: "/images/hero-parliament-mobile.png", width: 941, height: 1672 }}
+          desktop={{ src: "/images/hero-emblem.png", width: 1672, height: 941 }}
+          mobile={{ src: "/images/hero-emblem-mobile.png", width: 941, height: 1672 }}
           alt=""
           eager
           fill={false}
-          sizes="(min-width: 1024px) min(72vw, 1350px), (min-width: 768px) 60vw, 100vw"
-          className="absolute object-bottom max-md:inset-x-0 max-md:-bottom-[22vw] max-md:h-auto max-md:[mask-image:linear-gradient(to_bottom,transparent_20%,#000_32%)] max-md:w-full md:bottom-0 md:right-0 md:h-auto md:w-[60%] md:hero-fade lg:w-[min(72%,1350px,calc(var(--hero-h)*1.777))]"
+          sizes="(min-width: 1280px) min(80vw, 1350px), (min-width: 1024px) min(72vw, 1350px), (min-width: 768px) 60vw, 100vw"
+          className="absolute object-bottom max-md:inset-x-0 max-md:bottom-[-6vw] max-md:h-auto max-md:w-full md:bottom-0 md:right-0 md:h-auto md:w-[60%] lg:w-[min(72%,1350px,calc(var(--hero-h)*1.777))] xl:w-[min(80%,1350px,calc(var(--hero-h)*1.777))]"
         />
         <TricolorSwoosh />
 
-        <div className="relative container-x w-full pb-24 pt-10 max-md:pb-[calc(86vw+1.5rem)] md:pt-16 lg:pt-8">
+        <div className="relative container-x w-full pb-24 pt-10 max-md:pb-[calc(96vw+1.5rem)] md:pt-16 lg:pt-8">
           <div className="max-w-xl md:max-w-2xl">
             <p className="flex items-center gap-3 font-serif text-xl font-black text-navy">
               {t.hero.kicker} <span className="tricolor-line" />

@@ -4,7 +4,7 @@ import { collegeLine, type DocCollege } from "@/lib/document-types";
 export const ORG = {
   en: "INDIAN TECHNICAL VOCATIONAL AND TRAINING EDUCATION COUNCIL",
   hi: "भारतीय तकनीकी व्यावसायिक एवं प्रशिक्षण शिक्षा परिषद",
-  tagline: "(A National Council for Vocational Education and Training)",
+  tagline: "(An Autonomous Body for Vocational Education and Training)",
 };
 const LOGO = "/logos/logo-512.png";
 
