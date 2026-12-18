@@ -147,7 +147,7 @@ export const hi: Dictionary = {
     { icon: ic("settings"), label: "इंजीनियरिंग एवं तकनीकी" },
     { icon: ic("laptop"), label: "आईटी एवं डिजिटल कौशल" },
     { icon: ic("heart"), label: "स्वास्थ्य एवं पैरामेडिकल" },
-    { icon: ic("hotel"), label: "आतिथ्य एवं पर्यटन" },
+    { icon: ic("hotel"), label: "होटल प्रबंधन" },
     { icon: ic("scissors"), label: "सौंदर्य एवं वेलनेस" },
     { icon: ic("shirt"), label: "फ़ैशन एवं परिधान" },
     { icon: ic("hardhat"), label: "निर्माण एवं अवसंरचना" },
@@ -220,10 +220,10 @@ export const hi: Dictionary = {
   ],
 
   partners: [
-    { name: "Skill India", sub: "कौशल भारत - कुशल भारत" },
-    { name: "NSDC", sub: "राष्ट्रीय कौशल विकास निगम" },
-    { name: "MSDE", sub: "कौशल विकास एवं उद्यमशीलता मंत्रालय" },
-    { name: "AICTE", sub: "अखिल भारतीय तकनीकी शिक्षा परिषद" },
+    { name: "Skill India", sub: "कौशल भारत - कुशल भारत", logo: "/logos/partners/skill-india.png" },
+    { name: "NSDC", sub: "राष्ट्रीय कौशल विकास निगम", logo: "/logos/partners/nsdc.png" },
+    { name: "MSME", sub: "सूक्ष्म, लघु एवं मध्यम उद्यम मंत्रालय", logo: "/logos/partners/msme.png" },
+    { name: "NITI Aayog", sub: "राष्ट्रीय भारत परिवर्तन संस्थान", logo: "/logos/partners/niti-aayog.png" },
   ],
 
   footer: {

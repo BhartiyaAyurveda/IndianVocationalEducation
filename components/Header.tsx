@@ -23,7 +23,22 @@ export async function Header() {
   return (
     <header className="border-b border-slate-200 bg-white">
       <div className="flex container-x items-center justify-between gap-4 py-3">
-        <Link href={href(lang)} aria-label={t.header.homeLabel} className="flex min-w-0 items-center gap-3">
+        <Link href={href(lang)} aria-label={t.header.homeLabel} className="flex min-w-0 items-center gap-2 sm:gap-3">
+          {/* State Emblem of India, with its motto, left of the council seal */}
+          <span className="flex shrink-0 flex-col items-center">
+            <Image
+              src="/logos/emblem-nav.webp"
+              alt="State Emblem of India"
+              width={128}
+              height={200}
+              priority
+              className="h-11 w-auto sm:h-13"
+            />
+            <span lang="hi" className="font-hindi text-[8px] leading-none text-slate-700 sm:text-[9px]">
+              सत्यमेव जयते
+            </span>
+          </span>
+          <span aria-hidden="true" className="h-12 w-px shrink-0 bg-slate-300 sm:h-14" />
           <Logo className="h-14 sm:h-16" />
           <div className="min-w-0 leading-tight">
             <p lang="hi" className="font-hindi text-[13px] font-bold text-maroon sm:text-lg">

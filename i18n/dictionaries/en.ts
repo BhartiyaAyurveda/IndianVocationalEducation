@@ -146,7 +146,7 @@ export const en = {
     { icon: ic("settings"), label: "Engineering & Technical" },
     { icon: ic("laptop"), label: "IT & Digital Skills" },
     { icon: ic("heart"), label: "Healthcare & Paramedical" },
-    { icon: ic("hotel"), label: "Hospitality & Tourism" },
+    { icon: ic("hotel"), label: "Hotel Management" },
     { icon: ic("scissors"), label: "Beauty & Wellness" },
     { icon: ic("shirt"), label: "Fashion & Apparel" },
     { icon: ic("hardhat"), label: "Construction & Infrastructure" },
@@ -218,12 +218,12 @@ export const en = {
     { icon: ic("briefcase"), value: 80, suffix: "%+", label: "Placement Support*" },
   ],
 
-  // Add a `logo` path (e.g. "/logos/skill-india.png") once official logo files are placed in public/logos.
+  // `logo`: a 480×240 PNG in public/logos/partners (white background, logo centred). Without it the card shows name + sub.
   partners: [
-    { name: "Skill India", sub: "कौशल भारत - कुशल भारत" },
-    { name: "NSDC", sub: "National Skill Development Corporation" },
-    { name: "MSDE", sub: "Ministry of Skill Development & Entrepreneurship" },
-    { name: "AICTE", sub: "All India Council for Technical Education" },
+    { name: "Skill India", sub: "कौशल भारत - कुशल भारत", logo: "/logos/partners/skill-india.png" },
+    { name: "NSDC", sub: "National Skill Development Corporation", logo: "/logos/partners/nsdc.png" },
+    { name: "MSME", sub: "Ministry of Micro, Small & Medium Enterprises", logo: "/logos/partners/msme.png" },
+    { name: "NITI Aayog", sub: "National Institution for Transforming India", logo: "/logos/partners/niti-aayog.png" },
   ] as { name: string; sub: string; logo?: string }[],
 
   footer: {

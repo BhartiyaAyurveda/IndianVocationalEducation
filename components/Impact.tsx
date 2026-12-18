@@ -42,7 +42,14 @@ export async function Impact() {
               className="flex min-h-28 flex-col items-center justify-center gap-1 rounded-xl border border-slate-200 bg-white px-3 py-5 text-center shadow-sm transition hover:-translate-y-1 hover:shadow-md motion-reduce:transition-none sm:px-5 sm:py-6 2xl:min-h-32"
             >
               {p.logo ? (
-                <Image src={p.logo} alt={p.name} width={160} height={64} className="h-14 w-auto object-contain sm:h-16" />
+                <Image
+                  src={p.logo}
+                  alt={`${p.name}: ${p.sub}`}
+                  width={480}
+                  height={240}
+                  sizes="(min-width: 1024px) 240px, 45vw"
+                  className="h-auto w-full max-w-60 object-contain"
+                />
               ) : (
                 <>
                   <span className="font-serif text-lg font-black text-navy sm:text-xl 2xl:text-2xl">{p.name}</span>

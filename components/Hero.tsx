@@ -26,13 +26,13 @@ export async function Hero() {
   return (
     <section aria-labelledby="hero-title" className="relative">
       {/*
-        Mobile (<md): the portrait emblem keeps its natural ratio (height = 1.777 × width). Its top ~43%
-        is blank white, its bottom ~4% too, so it is pushed 6vw below the hero's edge. The gear's top
-        sits 43% down the image: 0.57 × 1.777 × 100vw ≈ 102vw above the image bottom, i.e. 96vw above
-        the hero bottom. The text block reserves that much bottom padding (+1.5rem), so the emblem
-        always starts below the buttons, at any phone width or text size.
-        Desktop: the landscape emblem (art in its right half, left half blank white) is pinned
-        bottom-right at its natural aspect ratio, so the whole gear always stays in view.
+        Mobile (<md): the portrait campus scene keeps its natural ratio (height = 1.777 × width). Its top
+        ~42% fades into white (baked into the PNG), and it is pushed 6vw below the hero's edge. The scene
+        comes in 43% down the image: 0.57 × 1.777 × 100vw ≈ 102vw above the image bottom, i.e. 96vw above
+        the hero bottom. The text block reserves that much bottom padding (+1.5rem), so the people
+        always stay below the buttons, at any phone width or text size.
+        Desktop: the landscape campus scene (art in its right half; left 40% and top 15% fade into white,
+        baked into the PNG) is pinned bottom-right at its natural aspect ratio, so the people stay in view.
         The hero's min-height tracks the image's height (width ÷ 1.78) so its top is never clipped;
         widths are capped in px so they don't grow with the root font size.
         The image always bleeds to the window's right edge.
@@ -44,8 +44,8 @@ export async function Hero() {
       */}
       <div className="relative overflow-hidden md:min-h-[max(520px,min(37.2vw,650px))] lg:flex lg:min-h-(--hero-h) lg:items-center lg:[--hero-h:clamp(620px,calc(100svh-10.8rem),820px)]">
         <ArtImage
-          desktop={{ src: "/images/hero-emblem.png", width: 1672, height: 941 }}
-          mobile={{ src: "/images/hero-emblem-mobile.png", width: 941, height: 1672 }}
+          desktop={{ src: "/images/hero-campus.png", width: 1672, height: 941 }}
+          mobile={{ src: "/images/hero-campus-mobile.png", width: 941, height: 1672 }}
           alt=""
           eager
           fill={false}
