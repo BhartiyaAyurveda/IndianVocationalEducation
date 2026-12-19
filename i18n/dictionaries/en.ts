@@ -247,7 +247,7 @@ export const en = {
     ] as Link[],
     contactTitle: "Contact Us",
     address: "New Delhi, India",
-    copyright: "© 2026 Indian Technical Vocational and Training Education Council. All Rights Reserved.",
+    copyright: "© 2023 Indian Technical Vocational and Training Education Council. All Rights Reserved.",
     legal: [
       { label: "Privacy Policy", href: "/privacy-policy" },
       { label: "Terms & Conditions", href: "/terms" },

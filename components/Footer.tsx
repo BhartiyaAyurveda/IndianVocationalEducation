@@ -58,6 +58,9 @@ export async function Footer() {
             <a href={`mailto:${contact.email}`} className="flex items-center gap-2 hover:text-saffron">
               <Mail className="h-4 w-4 shrink-0 text-saffron" aria-hidden="true" /> {contact.email}
             </a>
+            <a href={`mailto:${contact.verificationEmail}`} className="flex items-center gap-2 hover:text-saffron">
+              <Mail className="h-4 w-4 shrink-0 text-saffron" aria-hidden="true" /> {contact.verificationEmail}
+            </a>
             <p className="flex items-center gap-2">
               <Phone className="h-4 w-4 shrink-0 text-saffron" aria-hidden="true" /> {contact.phone}
             </p>
